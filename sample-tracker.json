@@ -1,0 +1,7 @@
+[
+  { "id": "acme-fullstack", "company": "Acme Cloud", "title": "Full Stack Engineer (React + .NET)", "location": "Tel Aviv (hybrid)", "url": "https://example.com/jobs/1", "score": 88, "why": "React + .NET, AWS, AI features", "gaps": "Asks for Kubernetes", "status": "ready" },
+  { "id": "bluebird-ai", "company": "Bluebird AI", "title": "AI Engineer (agents, RAG)", "location": "Ramat Gan", "url": "https://example.com/jobs/2", "score": 82, "why": "LLM agents and RAG in production", "gaps": "Python-heavy", "status": "ready" },
+  { "id": "northwind-frontend", "company": "Northwind", "title": "Senior Frontend Developer (React)", "location": "Herzliya", "url": "https://example.com/jobs/3", "score": 74, "why": "React, design systems, SSR", "gaps": "Asks for 5 years", "status": "applied", "appliedAt": "2026-11-20" },
+  { "id": "contoso-angular", "company": "Contoso", "title": "Angular Developer", "location": "Petah Tikva", "url": "https://example.com/jobs/4", "score": 70, "why": "Angular + RxJS", "gaps": "", "status": "found" },
+  { "id": "fabrikam-backend", "company": "Fabrikam", "title": "Backend Engineer (Go)", "location": "Haifa", "url": "https://example.com/jobs/5", "score": 35, "why": "", "gaps": "Go, Kubernetes, location", "status": "skipped" }
+]
